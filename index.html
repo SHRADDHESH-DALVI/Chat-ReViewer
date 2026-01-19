@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Chat ReViewer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="app">
+
+    <!-- NAME SELECT MODAL -->
+    <div id="nameModal">
+        <div class="modal-card">
+            <h3>Please select which is your name</h3>
+            <select id="nameSelect"></select>
+            <button onclick="confirmName()">Confirm</button>
+        </div>
+    </div>
+
+    <!-- LEFT SIDEBAR -->
+    <aside class="sidebar">
+        <div class="logo">Chat ReView</div>
+        <input type="text" class="search" placeholder="Search chats">
+        <label class="importBtn">
+            Import Chat Folder
+            <input type="file" id="importInput" webkitdirectory multiple hidden>
+        </label>
+        <div id="chatList"></div>
+    </aside>
+
+    <!-- CHAT SCREEN -->
+    <main class="chat-area">
+        <header class="chat-header">
+            
+            <div class="profile">
+                <img id="profilePic" src="default_profile.png">
+                <input type="file" id="profileUploader" hidden>
+            </div>
+            <div class="info">
+                <h3 id="chatName">👈🏻Select Folder</h3>
+                <p id="chatStatus"></p>
+            </div>
+            
+            <button id="sidebarToggle" class="sidebar-toggle">☰</button>
+        
+            <button id="changeWallpaper">Wallpaper</button>
+            <input type="file" id="wallpaperInput" accept="image/*" hidden>
+        </header>
+        <div id="chatWindow" class="chat-window"></div>
+        <div id="pinnedMessages" class="pinned-container" style="display: none;">
+            <h4>Pinned Messages</h4>
+            <div id="pinnedList"></div>
+            <button id="closePinned">Close</button>
+</div>
+        <footer class="chat-footer">
+            <input type="text" id="searchInput" placeholder="Search chat or day of chat">
+        </footer>
+    </main>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
